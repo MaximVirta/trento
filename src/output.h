@@ -27,6 +27,7 @@ class Output {
   /// - ``int`` event number
   /// - ``double`` impact parameter
   /// - ``int`` binary collisions
+  /// - ``int`` hadronic cross-section trials
   /// - ``const Event&`` Event object
   ///
   /// \endrst

@@ -136,7 +136,7 @@ NucleusPtr Nucleus::create(const std::string& species, double nucleon_dmin, doub
     }};
   else if (species == "Cu2")
     return NucleusPtr{new DeformedWoodsSaxonNucleus{
-       63, 4.20, 0.596, 0.162, -0.006, nucleon_dmin, _gamma
+       63, 4.20, 0.596, 0.162, 0., -0.006, nucleon_dmin, _gamma
     }};
   else if (species == "Xe")
     return NucleusPtr{new WoodsSaxonNucleus{
@@ -144,7 +144,7 @@ NucleusPtr Nucleus::create(const std::string& species, double nucleon_dmin, doub
     }};
   else if (species == "Xe2")
     return NucleusPtr{new DeformedWoodsSaxonNucleus{
-      129, 5.36, 0.590, 0.162, -0.003, nucleon_dmin, _gamma
+      129, 5.36, 0.590, 0.162, 0., -0.003, nucleon_dmin, _gamma
     }};
   else if (species == "Xe3")
     return NucleusPtr{new DeformedWoodsSaxonNucleus{
@@ -156,11 +156,11 @@ NucleusPtr Nucleus::create(const std::string& species, double nucleon_dmin, doub
     }};
   else if (species == "Au2")
     return NucleusPtr{new DeformedWoodsSaxonNucleus{
-      197, 6.38, 0.535, -0.131, -0.031, nucleon_dmin, _gamma
+      197, 6.38, 0.535, -0.131, 0., -0.031, nucleon_dmin, _gamma
     }};
   else if (species == "Au3")
     return NucleusPtr{new DeformedWoodsSaxonNucleus{
-      197, 6.62, 0.52, 0.14, 0., 0.0, nucleon_dmin, 0.7854
+      197, 6.62, _a0, _beta2, _beta3, _beta4, nucleon_dmin, _gamma
     }};
   else if (species == "Pb")
     return NucleusPtr{new WoodsSaxonNucleus{
@@ -176,19 +176,19 @@ NucleusPtr Nucleus::create(const std::string& species, double nucleon_dmin, doub
     }};
   else if (species == "U")
     return NucleusPtr{new DeformedWoodsSaxonNucleus{
-      238, 6.81, 0.600, 0.280, 0.093, nucleon_dmin, _gamma
+      238, 6.81, 0.600, 0.280, 0., 0.093, nucleon_dmin, _gamma
     }};
   else if (species == "U2")
     return NucleusPtr{new DeformedWoodsSaxonNucleus{
-      238, 6.86, 0.420, 0.265, 0.000, nucleon_dmin, _gamma
+      238, 6.86, 0.420, 0.265, 0., 0.000, nucleon_dmin, _gamma
     }};
   else if (species == "U3")
     return NucleusPtr{new DeformedWoodsSaxonNucleus{
-      238, 6.81, 0.55, _beta2, 0., 0.09, nucleon_dmin, _gamma
+      238, 6.81, _a0, _beta2, _beta3, _beta4, nucleon_dmin, _gamma
     }};
   else if (species == "U4")
     return NucleusPtr{new DeformedWoodsSaxonNucleus{
-      238, 6.67, 0.440, 0.280, 0.093, nucleon_dmin, _gamma
+      238, 6.67, 0.440, 0.280, 0., 0.093, nucleon_dmin, _gamma
     }};
   // Read nuclear configurations from HDF5.
   else if (hdf5::filename_is_hdf5(species)) {

@@ -184,7 +184,7 @@ NucleusPtr Nucleus::create(const std::string& species, double nucleon_dmin, doub
     }};
   else if (species == "U3")
     return NucleusPtr{new DeformedWoodsSaxonNucleus{
-      238, 6.81, _a0, _beta2, _beta3, _beta4, nucleon_dmin, _gamma
+      238, 7.07, _a0, _beta2, _beta3, _beta4, nucleon_dmin, _gamma
     }};
   else if (species == "U4")
     return NucleusPtr{new DeformedWoodsSaxonNucleus{
